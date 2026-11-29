@@ -212,3 +212,13 @@ msg: [1100011], hash: 4a8a08f09d37b73795649038408b5f33
 ```
 
 all bits are changed
+
+5. [[network-security-private-3rd.pdf#page=153&selection=66,0,67,15|What are the minimal and maximal amounts of padding that would be required in each of the hash functions?]]
+
+md4, md5, sha1 and sha2 all have the same padding schema. 
+
+Maximum padding is equal to blocksize + 64 bits. If blocksize is 512 then 576 bits are padded.
+
+Sha2-512 has maximum padding equal to 1152 bits.
+
+Sha3 has padding equal to $r + 3$, where $r$ is twice as long as hash size.

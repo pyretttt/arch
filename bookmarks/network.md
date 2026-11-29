@@ -222,3 +222,6 @@ Maximum padding is equal to blocksize + 64 bits. If blocksize is 512 then 576 bi
 Sha2-512 has maximum padding equal to 1152 bits.
 
 Sha3 has padding equal to $r + 3$, where $r$ is twice as long as hash size.
+
+6. [[network-security-private-3rd.pdf#page=153&selection=70,0,106,78|In section §5.7.1, we stated that without a length field and if the attacker can choose the IV, “any message of the form M|X will have the same hash as M|M|X or M|M|M|X”. Assume a hash that follows the Davies-Meyer construction (Figure 5-5) and that the attacker can choose the IV. Explain why the attacker can find an IV and a block M such that repeating M will result in collisions. For example, what does the IV need to be? What will the output of the encrypt function be? What will be the input of the second encrypt function be?]]
+

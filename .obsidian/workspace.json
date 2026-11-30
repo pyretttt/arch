@@ -6,7 +6,7 @@
       {
         "id": "1190ad3da5054f47",
         "type": "tabs",
-        "dimension": 66.09756097560975,
+        "dimension": 66.08247422680412,
         "children": [
           {
             "id": "49ba2707c8e31b1c",
@@ -183,12 +183,12 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 8
       },
       {
         "id": "6cd60c4c660c125a",
         "type": "tabs",
-        "dimension": 33.90243902439025,
+        "dimension": 33.91752577319588,
         "children": [
           {
             "id": "6672c9cca4388c32",
@@ -289,7 +289,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -443,14 +443,14 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "bdae37a2a90e8287",
+  "active": "88c51b963162dd6b",
   "lastOpenFiles": [
+    "network-security-private-3rd.pdf",
+    "bookmarks/math_concepts_for_ds.md",
     "fundamentals-of-english-grammar.pdf",
     "bookmarks/english_grammar.md",
     "bookmarks/network.md",
     "computer-networking-top-down-approach-9th.pdf",
-    "network-security-private-3rd.pdf",
-    "bookmarks/math_concepts_for_ds.md",
     "math-concepts-every-scientist-should.pdf",
     "serious-cryptography-practical-2nd.pdf",
     "decision_theory/DM_book.pdf",

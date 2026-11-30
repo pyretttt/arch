@@ -227,3 +227,22 @@ Sha3 has padding equal to $r + 3$, where $r$ is twice as long as hash size.
 
 6. [[network-security-private-3rd.pdf#page=153&selection=70,0,106,78|In section §5.7.1, we stated that without a length field and if the attacker can choose the IV, “any message of the form M|X will have the same hash as M|M|X or M|M|M|X”. Assume a hash that follows the Davies-Meyer construction (Figure 5-5) and that the attacker can choose the IV. Explain why the attacker can find an IV and a block M such that repeating M will result in collisions. For example, what does the IV need to be? What will the output of the encrypt function be? What will be the input of the second encrypt function be?]]
 
+Last block must be equal to $E(X, E(M, IV) \otimes IV)$. Thereof
+$$\begin{align}
+E(X, E(M, M_{i}) \otimes M_{i}) = E(X, E(M, IV) \otimes IV)
+\end{align}$$
+Where $M_{i} = E(M, IV) \otimes IV$, substituting
+$$\begin{align}
+E(X, E(M, E(M, IV) \otimes IV) \otimes (E(M, IV) \otimes IV)) = E(X, E(M, IV) \otimes IV)
+\end{align}$$
+Which requires
+$$\begin{align}
+E(M, E(M, IV) \otimes IV) \otimes (E(M, IV) \otimes IV) = E(M, IV) \otimes IV
+\end{align}$$
+Xoring both sides by $E(M, IV) \otimes IV$ gives
+$$\begin{align}
+E(M, E(M, IV) \otimes IV) = \vec{0}
+\end{align}$$
+Then 
+$$\begin{align}
+\end{align}$$

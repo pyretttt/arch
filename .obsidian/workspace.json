@@ -31,9 +31,9 @@
               "type": "pdf",
               "state": {
                 "file": "computer-networking-top-down-approach-9th.pdf",
-                "page": 516,
-                "left": 55,
-                "top": 84,
+                "page": 524,
+                "left": 71,
+                "top": 236,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -157,9 +157,9 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 247,
-                "left": 12,
-                "top": 249,
+                "page": 251,
+                "left": 38,
+                "top": 354,
                 "zoom": 1
               },
               "icon": "lucide-file-text",
@@ -183,7 +183,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 9
       },
       {
         "id": "6cd60c4c660c125a",
@@ -289,7 +289,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -443,15 +443,15 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "88c51b963162dd6b",
+  "active": "bdae37a2a90e8287",
   "lastOpenFiles": [
-    "network-security-private-3rd.pdf",
+    "fundamentals-of-english-grammar.pdf",
+    "bookmarks/english_grammar.md",
     "bookmarks/network.md",
+    "computer-networking-top-down-approach-9th.pdf",
+    "network-security-private-3rd.pdf",
     "bookmarks/math_concepts_for_ds.md",
     "math-concepts-every-scientist-should.pdf",
-    "bookmarks/english_grammar.md",
-    "fundamentals-of-english-grammar.pdf",
-    "computer-networking-top-down-approach-9th.pdf",
     "serious-cryptography-practical-2nd.pdf",
     "decision_theory/DM_book.pdf",
     "decision_theory/[Giovanni_Parmigiani,_Lurdes_Inoue]_Decision_Theor(libcats.org).pdf",

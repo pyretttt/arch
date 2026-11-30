@@ -1,4 +1,6 @@
-[[computer-networking-top-down-approach-9th.pdf#page=517&selection=10,0,12,74|Dealing with Hidden Terminals: RTS and CTS]]
+[[computer-networking-top-down-approach-9th.pdf#page=524&selection=41,0,41,14|Address Fields]]
+
+
 # Cryptography
 ***
 [[network-security-private-3rd.pdf#page=153&selection=16,0,16,31|Draw the Merkle tree associated]]

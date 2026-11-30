@@ -1,4 +1,4 @@
-[[fundamentals-of-english-grammar.pdf#page=248&selection=176,4,176,7|and]][[fundamentals-of-english-grammar.pdf#page=248&selection=176,0,181,11|(a) and @) have the same meaning. Word order:]]
+[[fundamentals-of-english-grammar.pdf#page=252&selection=2,0,6,14|He drank water because he was thirsty]]
 
 
 **Answers**:

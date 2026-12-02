@@ -6,7 +6,7 @@
       {
         "id": "1190ad3da5054f47",
         "type": "tabs",
-        "dimension": 69.7080291970803,
+        "dimension": 63.52941176470588,
         "children": [
           {
             "id": "49ba2707c8e31b1c",
@@ -46,9 +46,9 @@
               "state": {
                 "file": "probability/BDA3.pdf",
                 "page": 37,
-                "left": -102,
-                "top": 521,
-                "zoom": 1.2
+                "left": 72,
+                "top": 383,
+                "zoom": 1
               },
               "icon": "lucide-file-text",
               "title": "BDA3"
@@ -103,32 +103,16 @@
             }
           },
           {
-            "id": "5f40b5fc5357a0a0",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "network-security-private-3rd.pdf",
-                "page": 153,
-                "left": 50,
-                "top": 346,
-                "zoom": 0.8396464646464648
-              },
-              "icon": "lucide-file-text",
-              "title": "network-security-private-3rd"
-            }
-          },
-          {
             "id": "6bfb8395f541cad0",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 254,
-                "left": 3,
-                "top": 195,
-                "zoom": 1.1607476635514018
+                "page": 259,
+                "left": -23,
+                "top": 149,
+                "zoom": 0.7985212569316081
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -141,9 +125,9 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 157,
-                "left": 130,
-                "top": 221,
+                "page": 160,
+                "left": 5,
+                "top": 682,
                 "zoom": 1.2
               },
               "icon": "lucide-file-text",
@@ -157,13 +141,29 @@
               "type": "pdf",
               "state": {
                 "file": "computer-networking-top-down-approach-9th.pdf",
-                "page": 491,
-                "left": -180,
-                "top": 108,
-                "zoom": 1.1
+                "page": 541,
+                "left": 5,
+                "top": 358,
+                "zoom": 1
               },
               "icon": "lucide-file-text",
               "title": "computer-networking-top-down-approach-9th"
+            }
+          },
+          {
+            "id": "5f40b5fc5357a0a0",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "network-security-private-3rd.pdf",
+                "page": 134,
+                "left": 51,
+                "top": 168,
+                "zoom": 0.9090909090909091
+              },
+              "icon": "lucide-file-text",
+              "title": "network-security-private-3rd"
             }
           }
         ],
@@ -172,7 +172,7 @@
       {
         "id": "6cd60c4c660c125a",
         "type": "tabs",
-        "dimension": 30.29197080291971,
+        "dimension": 36.470588235294116,
         "children": [
           {
             "id": "6672c9cca4388c32",
@@ -287,7 +287,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -441,20 +441,20 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "8bc64eb2f09f8032",
+  "active": "95c0a501737eadc4",
   "lastOpenFiles": [
-    "bookmarks/math_concepts_for_ds.md",
-    "math-concepts-every-scientist-should.pdf",
+    "computer-networking-top-down-approach-9th.pdf",
     "bookmarks/network.md",
     "network-security-private-3rd.pdf",
+    "fundamentals-of-english-grammar.pdf",
+    "bookmarks/math_concepts_for_ds.md",
+    "math-concepts-every-scientist-should.pdf",
     "bookmarks/english_grammar.md",
+    "probability/BDA3.pdf",
     "bookmarks/probability/bda3.md",
     "bookmarks/probability/intro_to_probability_by_joseph_blitzstein.md",
     "bookmarks/progress.md",
     "bookmarks/probability/linear_algebra_math.md",
-    "fundamentals-of-english-grammar.pdf",
-    "computer-networking-top-down-approach-9th.pdf",
-    "probability/BDA3.pdf",
     "asynchronous-programming-cpp-multithreading.pdf",
     "decision_theory/downloadme.asp.pdf",
     "decision_theory/downloadme-2.asp.pdf",

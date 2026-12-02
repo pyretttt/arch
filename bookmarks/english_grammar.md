@@ -1,5 +1,5 @@
-[[fundamentals-of-english-grammar.pdf#page=252&selection=2,0,6,14|He drank water because he was thirsty]]
+[[fundamentals-of-english-grammar.pdf#page=260&selection=5,0,5,23|Making comparisons with]]
 
 
 **Answers**:
-![[fundamentals-of-english-grammar.pdf#page=495&rect=271,228,502,677]]
+![[fundamentals-of-english-grammar.pdf#page=496&rect=281,44,527,597]]

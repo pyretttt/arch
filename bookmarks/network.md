@@ -1,4 +1,4 @@
-[[computer-networking-top-down-approach-9th.pdf#page=524&selection=41,0,41,14|Address Fields]]
+[[computer-networking-top-down-approach-9th.pdf#page=541&selection=120,0,120,33|Energy is a precious resource in]]
 
 
 # Cryptography
@@ -227,24 +227,13 @@ Sha3 has padding equal to $r + 3$, where $r$ is twice as long as hash size.
 
 6. [[network-security-private-3rd.pdf#page=153&selection=70,0,106,78|In section §5.7.1, we stated that without a length field and if the attacker can choose the IV, “any message of the form M|X will have the same hash as M|M|X or M|M|M|X”. Assume a hash that follows the Davies-Meyer construction (Figure 5-5) and that the attacker can choose the IV. Explain why the attacker can find an IV and a block M such that repeating M will result in collisions. For example, what does the IV need to be? What will the output of the encrypt function be? What will be the input of the second encrypt function be?]]
 
-Last block must be equal to $E(X, E(M, IV) \otimes IV) \otimes E(M, IV) \otimes IV$. 
-If we now have message $M|X$ than final hash is
+
+If $E(IV, M) = 0$ than we start over again after each step _(each step hidden state will be just $IV$)_. And $M|M|\dots|X$ will be equal to $M|X$. So that $IV$ must be equal to 
 $$\begin{align}
-H_{0} = E(M, IV) \otimes IV \\
-H_{1} = E(X, H_{0}) \otimes H_{0}
+IV = D(0, M)
 \end{align}$$
-If we have message $M|M|X$ than we have
-$$\begin{align}
-C_{0} = E(M, IV) \otimes IV \\
-C_{1} = E(M, C_{0}) \otimes C_{0} \\
-C_{2} = E(X, C_{1}) \otimes C_{1}
-\end{align}$$
-We need to show that $C_{2} = H_{1}$ for some particular $IV$, w.r.t. $H_{0} = C_{0}$
-$$\begin{align}
-E(X, C_{1}) \otimes C_{1} = E(X, H_{0}) \otimes H_{0} \\
-E(X, E(M, C_{0}) \otimes C_{0}) \otimes E(M, C_{0}) \otimes C_{0} = E(X, H_{0}) \otimes H_{0}
-\end{align}$$
-Xoring both sides by $H_{0}$ _($C_{0}$)_ gives
-$$\begin{align}
-E(X, E(M, C_{0}) \otimes C_{0}) \otimes E(M, C_{0}) = E(X, H_{0})
-\end{align}$$
+So that if $E(M, IV)  = 0$ then $H_{0} = E(M, IV) \o\times IV = IV$ and we start over again.
+
+Attacker can find such $IV$ because it knows message, and can choose _(by definition of problem)_ an $IV$. 
+
+Input of the second _(third and so on)_ encryption function will be $IV$.

@@ -1,4 +1,4 @@
-[[fundamentals-of-english-grammar.pdf#page=260&selection=5,0,5,23|Making comparisons with]]
+[[fundamentals-of-english-grammar.pdf#page=267&selection=4,0,4,33|Comparative and superlative forms]]
 
 
 **Answers**:

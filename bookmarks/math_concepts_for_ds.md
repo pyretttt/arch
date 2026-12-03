@@ -1,2 +1,1 @@
-[[math-concepts-every-scientist-should.pdf#page=160&selection=4,0,10,9|In Chapter 2 and Chapter 3]]
-
+[[math-concepts-every-scientist-should.pdf#page=173&selection=216,0,216,16|Practical issues]]

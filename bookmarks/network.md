@@ -1,4 +1,4 @@
-[[computer-networking-top-down-approach-9th.pdf#page=541&selection=120,0,120,33|Energy is a precious resource in]]
+[[computer-networking-top-down-approach-9th.pdf#page=581&selection=5,0,5,37|Way back in Section 1.6, we described]]
 
 
 # Cryptography
@@ -237,3 +237,38 @@ So that if $E(M, IV)  = 0$ then $H_{0} = E(M, IV) \o\times IV = IV$ and we start
 Attacker can find such $IV$ because it knows message, and can choose _(by definition of problem)_ an $IV$. 
 
 Input of the second _(third and so on)_ encryption function will be $IV$.
+
+7. [[network-security-private-3rd.pdf#page=154&selection=10,0,24,6|Assume a secure 128-bit hash function and a 128-bit value d. Suppose you want to find a message that has a hash equal to d. Given that there are many more 2000-bit messages that map to a particular 128-bit hash than 1000-bit messages, would you theoretically have to test fewer 2000-bit messages to find one that has a hash of d than if you were to test 1000-bit messages?]]
+
+For 2000-bit messages there're $2^{1872}$ messages that expected to be mapped to hash of $d$. For 1000-bit messages there're $2^{872}$ messages that mapped to hash of $d$.
+
+In fact the same number of tests in average is required to find collision. For example if we try to find collision in both cases we expect to find collision in one of $2^{128}$ messages.
+
+8. [[network-security-private-3rd.pdf#page=154&selection=27,0,32,31|For you statistics fans, calculate the mean and standard deviation of the number of 1 bits in a randomly chosen 256-bit number.]]
+
+Let $p = 0.5$ then
+$$\begin{align}
+E(X) = 128 \\
+Var(X) = 64 \\
+\sigma(X) = 8
+\end{align}$$
+
+9. [[network-security-private-3rd.pdf#page=154&selection=35,0,76,38|For purposes of this exercise, we will define random as having all elements equally likely to be chosen. So a function that selects a 100-bit number will be random if every 100-bit number is equally likely to be chosen. Using this definition, if we look at the function x+ y, then the output will be random if at least one of x and y is random. For instance, y can always be 51, and yet the output will be random if x is random. For the following functions, find sufficient conditions for x, y, and z under which the output will be random:]]
+
+- $\sim x$ - X must be random
+- $x \otimes y$ - x or y must be random
+- $x \cup y$ - x and y both must be random. Or one random and other is $0$
+- $x \cap y$ - x and y both must be random. Or one random while the other is $1$
+- $Ch(x, y, z) = (x \cap y) \cup (-x \cap z)$ 
+x can be fixed, y and z must be random
+- $Maj(x, y, z) = (x \cap y) \cup (y \cap z) \cup (z \cap x)$ -
+x random, y = 1, and z = 0 or any other combination
+- $Parity(x, y, z) = x \otimes y \otimes z$ - at least one random
+- $y \otimes (x \cup -z)$ - y must be random or $x \cup -z$ random and $y$ fixed.
+
+10. [[network-security-private-3rd.pdf#page=154&selection=187,4,227,82|Prove that the function (x∧y)⊕ (x∧z) ⊕(y∧z) and the function (x∧y)∨ (x∧z) ∨(y∧ z) are equivalent. (Sorry—this isn’t too relevant to cryptography, but we’d stumbled on two different versions of the majority function in different documentation, and we had to think about it for a bit to realize they were the same. We figured you should have the same fun.)]]
+
+It's clear from vien diagram $z \cap x$ disjoint with XOR of first and second term.
+
+11. [[network-security-private-3rd.pdf#page=154&selection=228,6,233,59|§5.4.10 Computing a MAC with a Hash, we describe the append attack and listed the algorithms MD4, MD5, SHA-1, SHA2-256, and SHA2-512 as being vulnerable to this attack. Why aren’t SHA2-224 and SHA2-384 vulnerable to this attack?]]
+12. 

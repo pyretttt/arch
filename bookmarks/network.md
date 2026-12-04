@@ -1,4 +1,5 @@
-[[computer-networking-top-down-approach-9th.pdf#page=581&selection=5,0,5,37|Way back in Section 1.6, we described]]
+[[computer-networking-top-down-approach-9th.pdf#page=588&selection=4,0,4,13|Block Ciphers]]
+
 
 
 # Cryptography

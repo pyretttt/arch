@@ -1,1 +1,1 @@
-[[math-concepts-every-scientist-should.pdf#page=173&selection=216,0,216,16|Practical issues]]
+[[math-concepts-every-scientist-should.pdf#page=179&selection=47,0,47,16|Gradient descent]]

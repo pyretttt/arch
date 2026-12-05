@@ -6,7 +6,7 @@
       {
         "id": "1190ad3da5054f47",
         "type": "tabs",
-        "dimension": 73.27102803738318,
+        "dimension": 59.532710280373834,
         "children": [
           {
             "id": "49ba2707c8e31b1c",
@@ -46,8 +46,8 @@
               "state": {
                 "file": "probability/BDA3.pdf",
                 "page": 38,
-                "left": -95,
-                "top": 689,
+                "left": -70,
+                "top": 659,
                 "zoom": 1
               },
               "icon": "lucide-file-text",
@@ -109,10 +109,10 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 270,
-                "left": -14,
-                "top": 293,
-                "zoom": 0.897196261682243
+                "page": 273,
+                "left": -15,
+                "top": 497,
+                "zoom": 1.0429906542056075
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -125,9 +125,9 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 173,
-                "left": -55,
-                "top": 236,
+                "page": 179,
+                "left": -35,
+                "top": 329,
                 "zoom": 1.2
               },
               "icon": "lucide-file-text",
@@ -141,9 +141,9 @@
               "type": "pdf",
               "state": {
                 "file": "computer-networking-top-down-approach-9th.pdf",
-                "page": 588,
-                "left": 5,
-                "top": 647,
+                "page": 590,
+                "left": -110,
+                "top": 134,
                 "zoom": 1
               },
               "icon": "lucide-file-text",
@@ -158,9 +158,9 @@
               "state": {
                 "file": "network-security-private-3rd.pdf",
                 "page": 154,
-                "left": 59,
-                "top": 553,
-                "zoom": 1.6256313131313136
+                "left": 58,
+                "top": 419,
+                "zoom": 1.5198863636363638
               },
               "icon": "lucide-file-text",
               "title": "network-security-private-3rd"
@@ -172,7 +172,7 @@
       {
         "id": "6cd60c4c660c125a",
         "type": "tabs",
-        "dimension": 26.72897196261682,
+        "dimension": 40.46728971962617,
         "children": [
           {
             "id": "6672c9cca4388c32",
@@ -445,8 +445,8 @@
   "lastOpenFiles": [
     "computer-networking-top-down-approach-9th.pdf",
     "bookmarks/network.md",
-    "network-security-private-3rd.pdf",
     "bookmarks/probability/bda3.md",
+    "network-security-private-3rd.pdf",
     "probability/BDA3.pdf",
     "bookmarks/math_concepts_for_ds.md",
     "math-concepts-every-scientist-should.pdf",

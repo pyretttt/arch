@@ -1,4 +1,4 @@
-[[computer-networking-top-down-approach-9th.pdf#page=588&selection=4,0,4,13|Block Ciphers]]
+[[computer-networking-top-down-approach-9th.pdf#page=591&selection=354,0,354,29|8.2.2 Public Key Cryptography]]
 
 
 
@@ -272,4 +272,9 @@ x random, y = 1, and z = 0 or any other combination
 It's clear from vien diagram $z \cap x$ disjoint with XOR of first and second term.
 
 11. [[network-security-private-3rd.pdf#page=154&selection=228,6,233,59|§5.4.10 Computing a MAC with a Hash, we describe the append attack and listed the algorithms MD4, MD5, SHA-1, SHA2-256, and SHA2-512 as being vulnerable to this attack. Why aren’t SHA2-224 and SHA2-384 vulnerable to this attack?]]
-12. 
+
+Yes Md4, Md5, SHA-1, SHA-256 and SHA2-512 are vulnerable to extension attack, because they follow Merkle Damagard structure. So we can extend hash of $H(0, M | Padding | Length)$ to any other $H(Hash(M | Padding | Length), X | Padding | Length)$ so this hash is vulnerable to length extension attack, despite containing length field.
+
+Sha-224 and SHA-384 are not vulnerable to this attack because their hidden state is large than hash output so attacker can't just initialize internal state with hash output. It needs to guess internal state for SHA2-224: internal state is 256 bits and output hash is 224 bits, for SHA2-384: internal state is 512 bits and output 384 bits
+
+12. [[network-security-private-3rd.pdf#page=154&selection=234,4,243,45|Show how to compute a preimage of a hash in a modified form of SHA-3, where there are no c-bits. In other words, assume r=1600 and c=0, but otherwise, the algorithm is the same.]]

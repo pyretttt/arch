@@ -1,5 +1,4 @@
-[[computer-networking-top-down-approach-9th.pdf#page=591&selection=354,0,354,29|8.2.2 Public Key Cryptography]]
-
+[[computer-networking-top-down-approach-9th.pdf#page=593&selection=235,0,236,6|To generate the public and private RSA keys, Bob performs the following steps:]]
 
 
 # Cryptography
@@ -278,3 +277,22 @@ Yes Md4, Md5, SHA-1, SHA-256 and SHA2-512 are vulnerable to extension attack, be
 Sha-224 and SHA-384 are not vulnerable to this attack because their hidden state is large than hash output so attacker can't just initialize internal state with hash output. It needs to guess internal state for SHA2-224: internal state is 256 bits and output hash is 224 bits, for SHA2-384: internal state is 512 bits and output 384 bits
 
 12. [[network-security-private-3rd.pdf#page=154&selection=234,4,243,45|Show how to compute a preimage of a hash in a modified form of SHA-3, where there are no c-bits. In other words, assume r=1600 and c=0, but otherwise, the algorithm is the same.]]
+
+Consider two block message
+$$\begin{align}
+r_{2} = f(M_{1} \otimes r_{1}) \\
+H = f(M_{2} \otimes r_{2})
+\end{align}$$
+where $r_{1} = 0$, then we have
+$$\begin{align}
+M_{2} = f^{-1}(H) \otimes r_{2} \\
+= f^{-1}(H) \otimes f(M_{1})
+\end{align}$$
+We don't know $M_{2}$ and we don't know $f(M_{1})$. Let us choose arbitrary $f(M_{1}) = \hat{r}^{2}$ than we know $M_{2}$ and $M_{1} = f^{-1}({\hat{r}^2})$.
+
+So despite being able to find exact preimage we build preimage that just have the same hash.
+
+By induction it can be shown to work with more than two blocks.
+
+13. [[network-security-private-3rd.pdf#page=154&selection=244,4,247,1|Show how in SHA-3 the work factor for finding a preimage is dependent on the size of c.]]
+

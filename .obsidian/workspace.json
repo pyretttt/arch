@@ -6,7 +6,7 @@
       {
         "id": "1190ad3da5054f47",
         "type": "tabs",
-        "dimension": 59.532710280373834,
+        "dimension": 72.58928571428571,
         "children": [
           {
             "id": "49ba2707c8e31b1c",
@@ -109,10 +109,10 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 273,
-                "left": -15,
-                "top": 497,
-                "zoom": 1.0429906542056075
+                "page": 276,
+                "left": -4,
+                "top": 537,
+                "zoom": 1.0836448598130841
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -141,9 +141,9 @@
               "type": "pdf",
               "state": {
                 "file": "computer-networking-top-down-approach-9th.pdf",
-                "page": 590,
-                "left": -110,
-                "top": 134,
+                "page": 593,
+                "left": -1,
+                "top": 196,
                 "zoom": 1
               },
               "icon": "lucide-file-text",
@@ -158,9 +158,9 @@
               "state": {
                 "file": "network-security-private-3rd.pdf",
                 "page": 154,
-                "left": 58,
-                "top": 419,
-                "zoom": 1.5198863636363638
+                "left": 55,
+                "top": 423,
+                "zoom": 1.2200126262626265
               },
               "icon": "lucide-file-text",
               "title": "network-security-private-3rd"
@@ -172,7 +172,7 @@
       {
         "id": "6cd60c4c660c125a",
         "type": "tabs",
-        "dimension": 40.46728971962617,
+        "dimension": 27.41071428571429,
         "children": [
           {
             "id": "6672c9cca4388c32",
@@ -445,13 +445,13 @@
   "lastOpenFiles": [
     "computer-networking-top-down-approach-9th.pdf",
     "bookmarks/network.md",
-    "bookmarks/probability/bda3.md",
     "network-security-private-3rd.pdf",
+    "bookmarks/english_grammar.md",
+    "fundamentals-of-english-grammar.pdf",
+    "bookmarks/probability/bda3.md",
     "probability/BDA3.pdf",
     "bookmarks/math_concepts_for_ds.md",
     "math-concepts-every-scientist-should.pdf",
-    "bookmarks/english_grammar.md",
-    "fundamentals-of-english-grammar.pdf",
     "bookmarks/probability/intro_to_probability_by_joseph_blitzstein.md",
     "bookmarks/progress.md",
     "bookmarks/probability/linear_algebra_math.md",

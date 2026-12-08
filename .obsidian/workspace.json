@@ -6,7 +6,7 @@
       {
         "id": "1190ad3da5054f47",
         "type": "tabs",
-        "dimension": 72.58928571428571,
+        "dimension": 74.02597402597402,
         "children": [
           {
             "id": "49ba2707c8e31b1c",
@@ -46,8 +46,8 @@
               "state": {
                 "file": "probability/BDA3.pdf",
                 "page": 38,
-                "left": -70,
-                "top": 659,
+                "left": -1,
+                "top": 487,
                 "zoom": 1
               },
               "icon": "lucide-file-text",
@@ -109,10 +109,10 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 276,
-                "left": -4,
-                "top": 537,
-                "zoom": 1.0836448598130841
+                "page": 290,
+                "left": -18,
+                "top": 561,
+                "zoom": 1.0425138632162663
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -125,10 +125,10 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 179,
-                "left": -35,
-                "top": 329,
-                "zoom": 1.2
+                "page": 187,
+                "left": -18,
+                "top": 267,
+                "zoom": 1
               },
               "icon": "lucide-file-text",
               "title": "math-concepts-every-scientist-should"
@@ -141,10 +141,10 @@
               "type": "pdf",
               "state": {
                 "file": "computer-networking-top-down-approach-9th.pdf",
-                "page": 593,
-                "left": -1,
-                "top": 196,
-                "zoom": 1
+                "page": 601,
+                "left": -5,
+                "top": 493,
+                "zoom": 1.1
               },
               "icon": "lucide-file-text",
               "title": "computer-networking-top-down-approach-9th"
@@ -157,10 +157,10 @@
               "type": "pdf",
               "state": {
                 "file": "network-security-private-3rd.pdf",
-                "page": 154,
-                "left": 55,
-                "top": 423,
-                "zoom": 1.2200126262626265
+                "page": 160,
+                "left": 35,
+                "top": 496,
+                "zoom": 1.1
               },
               "icon": "lucide-file-text",
               "title": "network-security-private-3rd"
@@ -172,7 +172,7 @@
       {
         "id": "6cd60c4c660c125a",
         "type": "tabs",
-        "dimension": 27.41071428571429,
+        "dimension": 25.97402597402597,
         "children": [
           {
             "id": "6672c9cca4388c32",
@@ -445,13 +445,13 @@
   "lastOpenFiles": [
     "computer-networking-top-down-approach-9th.pdf",
     "bookmarks/network.md",
+    "math-concepts-every-scientist-should.pdf",
     "network-security-private-3rd.pdf",
+    "bookmarks/math_concepts_for_ds.md",
     "bookmarks/english_grammar.md",
     "fundamentals-of-english-grammar.pdf",
     "bookmarks/probability/bda3.md",
     "probability/BDA3.pdf",
-    "bookmarks/math_concepts_for_ds.md",
-    "math-concepts-every-scientist-should.pdf",
     "bookmarks/probability/intro_to_probability_by_joseph_blitzstein.md",
     "bookmarks/progress.md",
     "bookmarks/probability/linear_algebra_math.md",

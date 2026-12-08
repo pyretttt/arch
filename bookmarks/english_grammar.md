@@ -1,4 +1,3 @@
-[[fundamentals-of-english-grammar.pdf#page=276&selection=167,0,183,26|The more, the merrier and the sooner, the better are two common expressions]]
-
+[[fundamentals-of-english-grammar.pdf#page=290&selection=152,0,156,8|Active vs. passive.]]
 **Answers**:
-![[fundamentals-of-english-grammar.pdf#page=498&rect=23,13,276,383]]
+![[fundamentals-of-english-grammar.pdf#page=499&rect=17,57,265,677]]

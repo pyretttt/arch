@@ -1,9 +1,10 @@
-[[computer-networking-top-down-approach-9th.pdf#page=593&selection=235,0,236,6|To generate the public and private RSA keys, Bob performs the following steps:]]
+[[computer-networking-top-down-approach-9th.pdf#page=601&selection=17,0,17,56|Think of the number of the times you’ve signed your name]]
+
 
 
 # Cryptography
 ***
-[[network-security-private-3rd.pdf#page=153&selection=16,0,16,31|Draw the Merkle tree associated]]
+[[network-security-private-3rd.pdf#page=160&selection=83,0,83,50|The implication is that if we can find two numbers]]
 
 ## 4-6-Homework
 ***
@@ -295,4 +296,42 @@ So despite being able to find exact preimage we build preimage that just have th
 By induction it can be shown to work with more than two blocks.
 
 13. [[network-security-private-3rd.pdf#page=154&selection=244,4,247,1|Show how in SHA-3 the work factor for finding a preimage is dependent on the size of c.]]
+$c$ part of the 1600 bit state. The attacker can fore the $r$ portions to match by choosing blocks cleverly, but the $c$ portion evolves only through the permutation $f$. To make two different inputs collide in the way that breaks the hash, they have to find a collision in the hidden $c$ bits, which is a birthday type search costing about $2^{c/2}$.
 
+We can choose the block last message block we would like, but we still need to find corresponding $c$ part. 
+
+**You only have to match capacity.** Since you control the rate part by choosing the next block, if two prefixes give states with equal capacity but different rate, you pick the next block of one message to XOR away the rate difference. Both states then become identical. So the capacity is the only “hidden” part you need to line up, and only once, not at every step.
+
+14. [[network-security-private-3rd.pdf#page=154&selection=248,4,264,70|Suppose Alice and Bob share a key KAB , and Alice uses, as a MAC for message M to Bob, SHA-3(M|KAB ). Would this be vulnerable to the append attack discussed in §5.4.10?]]
+
+As soon as SHA-3 Uses only part of the final state as the hash itself, it's not possible to use append attack:
+
+|Variant|Output d|Capacity c|Rate r|
+|---|---|---|---|
+|SHA3-224|224|448|1152|
+|SHA3-256|256|512|1088|
+|SHA3-384|384|768|832|
+|SHA3-512|512|1024|576|
+- **SHA3-256:** the attacker sees 256 bits. The other 832 rate bits and all 512 capacity bits are unknown.
+- **SHA3-512:** the attacker sees 512 of the 576 rate bits. The missing 64 rate bits could be guessed (2^64), but the 1024 capacity bits are still unknown.
+
+15. [[network-security-private-3rd.pdf#page=154&selection=265,4,272,91|In §5.8.1 SHA-1 Internal Encryption Algorithm, we mention three bitwise operations, ⊕, majority, and selection. Write the truth table for these three functions assuming the three inputs are each one bit long. Now what would the output be if the inputs a, b, and c are 32 bits long, in these cases: • Each of a, b, c is all 0s • Each of a, b, c is all 1s • a, b, and c are random numbers (meaning that for each of them, about half the bits are 0) What is the probability of 0 versus 1 in a specified bit of the output under each of these functions]]
+
+
+| Input | XOR | MAJORITY | SELECTION |
+| ----- | --- | -------- | --------- |
+| 000   | 0   | 0        | 0         |
+| 001   | 1   | 0        | 0         |
+| 010   | 1   | 0        | 1         |
+| 011   | 0   | 1        | 1         |
+| 100   | 1   | 0        | 0         |
+| 101   | 0   | 1        | 1         |
+| 110   | 0   | 1        | 0         |
+| 111   | 1   | 1        | 1         |
+
+
+| function  | 0s  | 1s  | random                            |
+| --------- | --- | --- | --------------------------------- |
+| XOR       | 0   | 1   | P(x = 1) = 1/2 <br>P(x = 0) = 1/2 |
+| MAJORITY  | 0   | 1   | 1/2                               |
+| SELECTION | 0   | 1   | P(x = 1) = 1/2<br>P(x = 0) = 1/2  |

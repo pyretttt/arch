@@ -31,9 +31,9 @@
               "type": "pdf",
               "state": {
                 "file": "computer-networking-top-down-approach-9th.pdf",
-                "page": 491,
-                "left": 61,
-                "top": 145,
+                "page": 607,
+                "left": 22,
+                "top": 234,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -61,9 +61,9 @@
               "type": "pdf",
               "state": {
                 "file": "probability/BDA3.pdf",
-                "page": 31,
-                "left": 74,
-                "top": 635,
+                "page": 38,
+                "left": 84,
+                "top": 375,
                 "zoom": 1.4
               },
               "icon": "lucide-file-text",
@@ -141,9 +141,9 @@
               "type": "pdf",
               "state": {
                 "file": "network-security-private-3rd.pdf",
-                "page": 153,
-                "left": 8,
-                "top": 703,
+                "page": 160,
+                "left": 33,
+                "top": 389,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -173,9 +173,9 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 133,
-                "left": 30,
-                "top": 610,
+                "page": 187,
+                "left": 48,
+                "top": 119,
                 "zoom": 1.3
               },
               "icon": "lucide-file-text",
@@ -183,7 +183,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 1
       },
       {
         "id": "6cd60c4c660c125a",
@@ -275,7 +275,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -429,18 +429,18 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "991e604962e80dbf",
+  "active": "88c51b963162dd6b",
   "lastOpenFiles": [
-    "fundamentals-of-english-grammar.pdf",
-    "bookmarks/english_grammar.md",
-    "bookmarks/network.md",
     "computer-networking-top-down-approach-9th.pdf",
+    "bookmarks/network.md",
     "bookmarks/probability/bda3.md",
     "probability/BDA3.pdf",
-    "math-concepts-every-scientist-should.pdf",
-    "multivariable.pdf",
     "bookmarks/math_concepts_for_ds.md",
+    "math-concepts-every-scientist-should.pdf",
     "network-security-private-3rd.pdf",
+    "bookmarks/english_grammar.md",
+    "fundamentals-of-english-grammar.pdf",
+    "multivariable.pdf",
     "probability/Introduction to Probability by Joseph K. Blitzstein, Jessica Hwang (z-lib.org).pdf",
     "decision_theory/[Giovanni_Parmigiani,_Lurdes_Inoue]_Decision_Theor(libcats.org).pdf",
     "decision_theory/DM_book.pdf",

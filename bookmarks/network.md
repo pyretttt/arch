@@ -1,6 +1,4 @@
-[[computer-networking-top-down-approach-9th.pdf#page=601&selection=17,0,17,56|Think of the number of the times you’ve signed your name]]
-
-
+[[computer-networking-top-down-approach-9th.pdf#page=607&selection=61,0,61,41|If Alice has a well-known network address]]
 
 # Cryptography
 ***

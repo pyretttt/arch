@@ -1,8 +1,11 @@
-[[computer-networking-top-down-approach-9th.pdf#page=607&selection=61,0,61,41|If Alice has a well-known network address]]
+[[computer-networking-top-down-approach-9th.pdf#page=631&selection=37,32,37,63|Dragonfly Key Exchange protocol]]
 
 # Cryptography
 ***
-[[network-security-private-3rd.pdf#page=160&selection=83,0,83,50|The implication is that if we can find two numbers]]
+[[network-security-private-3rd.pdf#page=169&selection=122,0,122,30|There is a way to speed up RSA]]
+
+
+
 
 ## 4-6-Homework
 ***

@@ -31,9 +31,9 @@
               "type": "pdf",
               "state": {
                 "file": "computer-networking-top-down-approach-9th.pdf",
-                "page": 607,
-                "left": 22,
-                "top": 234,
+                "page": 631,
+                "left": -20,
+                "top": 120,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -61,9 +61,9 @@
               "type": "pdf",
               "state": {
                 "file": "probability/BDA3.pdf",
-                "page": 38,
-                "left": 84,
-                "top": 375,
+                "page": 41,
+                "left": 96,
+                "top": 647,
                 "zoom": 1.4
               },
               "icon": "lucide-file-text",
@@ -141,9 +141,9 @@
               "type": "pdf",
               "state": {
                 "file": "network-security-private-3rd.pdf",
-                "page": 160,
-                "left": 33,
-                "top": 389,
+                "page": 169,
+                "left": 20,
+                "top": 499,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -157,10 +157,10 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 293,
-                "left": -14,
-                "top": 464,
-                "zoom": 1.0640186915887853
+                "page": 305,
+                "left": -11,
+                "top": 488,
+                "zoom": 1.1130841121495327
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -173,10 +173,10 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 187,
-                "left": 48,
-                "top": 119,
-                "zoom": 1.3
+                "page": 199,
+                "left": -6,
+                "top": 667,
+                "zoom": 1.1
               },
               "icon": "lucide-file-text",
               "title": "math-concepts-every-scientist-should"
@@ -440,12 +440,12 @@
     "network-security-private-3rd.pdf",
     "bookmarks/english_grammar.md",
     "fundamentals-of-english-grammar.pdf",
+    "bookmarks/progress.md",
     "multivariable.pdf",
     "probability/Introduction to Probability by Joseph K. Blitzstein, Jessica Hwang (z-lib.org).pdf",
     "decision_theory/[Giovanni_Parmigiani,_Lurdes_Inoue]_Decision_Theor(libcats.org).pdf",
     "decision_theory/DM_book.pdf",
     "decision_theory/downloadme-2.asp.pdf",
-    "bookmarks/progress.md",
     "bookmarks/probability/intro_to_probability_by_joseph_blitzstein.md",
     "bookmarks/probability/linear_algebra_math.md",
     "bookmarks/db/postgresql_up_and_running.md",

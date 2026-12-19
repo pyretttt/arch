@@ -1,8 +1,7 @@
-[[computer-networking-top-down-approach-9th.pdf#page=631&selection=37,32,37,63|Dragonfly Key Exchange protocol]]
-
+[[computer-networking-top-down-approach-9th.pdf#page=659&selection=4,1,6,2|note on URLs. In]]
 # Cryptography
 ***
-[[network-security-private-3rd.pdf#page=169&selection=122,0,122,30|There is a way to speed up RSA]]
+[[network-security-private-3rd.pdf#page=172&selection=47,0,47,66|It is useful to have some standard for the encoding of information]]
 
 
 

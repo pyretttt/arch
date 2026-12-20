@@ -97,4 +97,4 @@ visitors_number, how_many_had_to_wait, average_wait_time, when_did_close
 
 # Chapter-2
 ***
-[[BDA3.pdf#page=41&selection=268,0,268,59|Bayes succeeded in evaluating the denominator, showing that]]
+[[BDA3.pdf#page=44&selection=16,0,16,31|Informative prior distributions]]

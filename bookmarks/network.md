@@ -1,7 +1,7 @@
 [[computer-networking-top-down-approach-9th.pdf#page=659&selection=4,1,6,2|note on URLs. In]]
 # Cryptography
 ***
-[[network-security-private-3rd.pdf#page=172&selection=47,0,47,66|It is useful to have some standard for the encoding of information]]
+[[network-security-private-3rd.pdf#page=175&selection=26,0,26,14|Diffie-Hellman]]
 
 
 

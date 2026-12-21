@@ -97,4 +97,4 @@ visitors_number, how_many_had_to_wait, average_wait_time, when_did_close
 
 # Chapter-2
 ***
-[[BDA3.pdf#page=44&selection=16,0,16,31|Informative prior distributions]]
+[[BDA3.pdf#page=49&selection=65,0,65,23|Likelihood of one data]]

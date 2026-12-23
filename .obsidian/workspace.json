@@ -143,7 +143,7 @@
                 "file": "network-security-private-3rd.pdf",
                 "page": 180,
                 "left": 45,
-                "top": 590,
+                "top": 228,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -173,9 +173,9 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 216,
-                "left": 8,
-                "top": 483,
+                "page": 217,
+                "left": 7,
+                "top": 301,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -183,7 +183,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 3
       },
       {
         "id": "6cd60c4c660c125a",
@@ -275,7 +275,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -429,16 +429,16 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "88c51b963162dd6b",
+  "active": "4316af50afa7ddce",
   "lastOpenFiles": [
-    "network-security-private-3rd.pdf",
+    "bookmarks/math_concepts_for_ds.md",
+    "math-concepts-every-scientist-should.pdf",
     "bookmarks/network.md",
+    "network-security-private-3rd.pdf",
     "bookmarks/english_grammar.md",
     "fundamentals-of-english-grammar.pdf",
     "bookmarks/probability/bda3.md",
     "probability/BDA3.pdf",
-    "bookmarks/math_concepts_for_ds.md",
-    "math-concepts-every-scientist-should.pdf",
     "computer-networking-top-down-approach-9th.pdf",
     "bookmarks/progress.md",
     "multivariable.pdf",

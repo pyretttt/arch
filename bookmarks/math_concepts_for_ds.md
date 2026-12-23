@@ -1,1 +1,1 @@
-[[math-concepts-every-scientist-should.pdf#page=216&selection=80,0,80,47|The idea behind sampling approaches to Bayesian]]
+[[math-concepts-every-scientist-should.pdf#page=217&selection=270,0,270,17|MCMC code example]]

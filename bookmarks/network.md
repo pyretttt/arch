@@ -1,7 +1,7 @@
 [[computer-networking-top-down-approach-9th.pdf#page=659&selection=4,1,6,2|note on URLs. In]]
 # Cryptography
 ***
-[[network-security-private-3rd.pdf#page=176&selection=14,6,16,20|MITM (Meddler-in-the-Middle) Attack]]
+[[network-security-private-3rd.pdf#page=180&selection=100,0,100,45|Using the same sort of keys as Diffie-Hellman]]
 
 
 ## 4-6-Homework

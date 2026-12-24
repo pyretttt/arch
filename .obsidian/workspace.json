@@ -61,9 +61,9 @@
               "type": "pdf",
               "state": {
                 "file": "probability/BDA3.pdf",
-                "page": 49,
-                "left": -69,
-                "top": 259,
+                "page": 52,
+                "left": -4,
+                "top": 404,
                 "zoom": 1.2
               },
               "icon": "lucide-file-text",
@@ -143,7 +143,7 @@
                 "file": "network-security-private-3rd.pdf",
                 "page": 180,
                 "left": 45,
-                "top": 228,
+                "top": 358,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -157,10 +157,10 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 325,
-                "left": -15,
-                "top": 189,
-                "zoom": 1.013551401869159
+                "page": 328,
+                "left": -10,
+                "top": 505,
+                "zoom": 1.0135514018691587
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -173,9 +173,9 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 217,
-                "left": 7,
-                "top": 301,
+                "page": 224,
+                "left": 5,
+                "top": 611,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -433,12 +433,12 @@
   "lastOpenFiles": [
     "fundamentals-of-english-grammar.pdf",
     "bookmarks/english_grammar.md",
+    "bookmarks/probability/bda3.md",
     "probability/BDA3.pdf",
     "bookmarks/math_concepts_for_ds.md",
     "math-concepts-every-scientist-should.pdf",
-    "bookmarks/network.md",
     "network-security-private-3rd.pdf",
-    "bookmarks/probability/bda3.md",
+    "bookmarks/network.md",
     "computer-networking-top-down-approach-9th.pdf",
     "bookmarks/progress.md",
     "multivariable.pdf",

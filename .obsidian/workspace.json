@@ -175,7 +175,7 @@
                 "file": "probability/bayes/BDA3.pdf",
                 "page": 54,
                 "left": -13,
-                "top": 553,
+                "top": 758,
                 "zoom": 1.1225490196078431
               },
               "icon": "lucide-file-text",
@@ -444,6 +444,7 @@
   },
   "active": "8cef8473a8d76230",
   "lastOpenFiles": [
+    "probability/bayes/Bayesian-Workflow.pdf",
     "probability/bayes/BDA3.pdf",
     "bookmarks/probability/bda3.md",
     "bookmarks/english_grammar.md",

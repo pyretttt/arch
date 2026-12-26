@@ -55,22 +55,6 @@
             }
           },
           {
-            "id": "4316af50afa7ddce",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "probability/BDA3.pdf",
-                "page": 52,
-                "left": -4,
-                "top": 404,
-                "zoom": 1.2
-              },
-              "icon": "lucide-file-text",
-              "title": "BDA3"
-            }
-          },
-          {
             "id": "78a5d172f872a2f1",
             "type": "leaf",
             "state": {
@@ -79,7 +63,7 @@
                 "file": "linux-networking-professionals-enterprise.pdf",
                 "page": 515,
                 "left": 5,
-                "top": 568,
+                "top": 572,
                 "zoom": 2.3
               },
               "icon": "lucide-file-text",
@@ -142,8 +126,8 @@
               "state": {
                 "file": "network-security-private-3rd.pdf",
                 "page": 180,
-                "left": 123,
-                "top": 151,
+                "left": 96,
+                "top": 322,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -174,16 +158,32 @@
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
                 "page": 224,
-                "left": 5,
-                "top": 611,
-                "zoom": 1.1
+                "left": 49,
+                "top": 656,
+                "zoom": 1
               },
               "icon": "lucide-file-text",
               "title": "math-concepts-every-scientist-should"
             }
+          },
+          {
+            "id": "316260c6cb2939e5",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "probability/bayes/BDA3.pdf",
+                "page": 54,
+                "left": -13,
+                "top": 553,
+                "zoom": 1.1225490196078431
+              },
+              "icon": "lucide-file-text",
+              "title": "BDA3"
+            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 10
       },
       {
         "id": "6cd60c4c660c125a",
@@ -266,6 +266,20 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "bookmarks/english_grammar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "english_grammar"
+            }
+          },
+          {
+            "id": "8cef8473a8d76230",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "bookmarks/probability/bda3.md",
                 "mode": "source",
                 "source": false
@@ -275,7 +289,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -334,8 +348,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 343.39453125,
-    "collapsed": true
+    "width": 343.39453125
   },
   "right": {
     "id": "6835bb1ade82e76c",
@@ -429,23 +442,23 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "991e604962e80dbf",
+  "active": "8cef8473a8d76230",
   "lastOpenFiles": [
-    "network-security-private-3rd.pdf",
-    "bookmarks/english_grammar.md",
-    "fundamentals-of-english-grammar.pdf",
+    "probability/bayes/BDA3.pdf",
     "bookmarks/probability/bda3.md",
-    "probability/BDA3.pdf",
-    "bookmarks/math_concepts_for_ds.md",
+    "bookmarks/english_grammar.md",
+    "probability/bayes/West M., Harrison J. Bayesian forecasting and dynamic models (Springer, 1997)(ISBN 0387947256)(695s)_GL_.pdf",
+    "probability/bayes/Lambert.pdf",
+    "probability/bayes/kruschke_bayesian_in_R.pdf",
+    "probability/bayes/Hoff.pdf",
+    "probability/bayes/RM-StatRethink-Bayes.pdf",
+    "probability/bayes",
     "math-concepts-every-scientist-should.pdf",
+    "network-security-private-3rd.pdf",
+    "fundamentals-of-english-grammar.pdf",
+    "bookmarks/math_concepts_for_ds.md",
     "bookmarks/network.md",
-    "computer-networking-top-down-approach-9th.pdf",
     "bookmarks/progress.md",
-    "multivariable.pdf",
-    "probability/Introduction to Probability by Joseph K. Blitzstein, Jessica Hwang (z-lib.org).pdf",
-    "decision_theory/[Giovanni_Parmigiani,_Lurdes_Inoue]_Decision_Theor(libcats.org).pdf",
-    "decision_theory/DM_book.pdf",
-    "decision_theory/downloadme-2.asp.pdf",
     "bookmarks/probability/intro_to_probability_by_joseph_blitzstein.md",
     "bookmarks/probability/linear_algebra_math.md",
     "bookmarks/db/postgresql_up_and_running.md",

@@ -97,4 +97,4 @@ visitors_number, how_many_had_to_wait, average_wait_time, when_did_close
 
 # Chapter-2
 ***
-[[BDA3.pdf#page=52&selection=256,0,256,56|Normal distribution with known mean but unknown variance]]
+[[BDA3.pdf#page=54&selection=165,0,165,34|The negative binomial distribution]]

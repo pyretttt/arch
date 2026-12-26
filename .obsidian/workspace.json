@@ -142,8 +142,8 @@
               "state": {
                 "file": "network-security-private-3rd.pdf",
                 "page": 180,
-                "left": 45,
-                "top": 358,
+                "left": 123,
+                "top": 151,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -157,10 +157,10 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 328,
-                "left": -10,
-                "top": 505,
-                "zoom": 1.0135514018691587
+                "page": 334,
+                "left": -8,
+                "top": 138,
+                "zoom": 1.013551401869159
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -183,7 +183,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 8
       },
       {
         "id": "6cd60c4c660c125a",
@@ -431,13 +431,13 @@
   },
   "active": "991e604962e80dbf",
   "lastOpenFiles": [
-    "fundamentals-of-english-grammar.pdf",
+    "network-security-private-3rd.pdf",
     "bookmarks/english_grammar.md",
+    "fundamentals-of-english-grammar.pdf",
     "bookmarks/probability/bda3.md",
     "probability/BDA3.pdf",
     "bookmarks/math_concepts_for_ds.md",
     "math-concepts-every-scientist-should.pdf",
-    "network-security-private-3rd.pdf",
     "bookmarks/network.md",
     "computer-networking-top-down-approach-9th.pdf",
     "bookmarks/progress.md",

@@ -1,6 +1,5 @@
-[[fundamentals-of-english-grammar.pdf#page=328&selection=169,0,171,14|MORE NONCOUNT NOUNS]]
-
+[[fundamentals-of-english-grammar.pdf#page=335&selection=5,0,13,17|NOUNS THAT CAN BE COUNT OR NONCOUNT]]
 
 
 **Answers**:
-![[fundamentals-of-english-grammar.pdf#page=501&rect=273,27,460,156]]
+![[fundamentals-of-english-grammar.pdf#page=503&rect=266,25,532,668]]

@@ -11,6 +11,7 @@
 - [x] [[gamma_chi_student_f_distributions.pdf]]
 - [ ] [[EvansRosenthalProbability.pdf]]
 - [ ] [[Introduction to Probability by Joseph K. Blitzstein, Jessica Hwang (z-lib.org).pdf]]
+- [ ] [[Hoff.pdf]]
 
 # CV
 ***

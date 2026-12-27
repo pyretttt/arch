@@ -1,7 +1,7 @@
 [[computer-networking-top-down-approach-9th.pdf#page=659&selection=4,1,6,2|note on URLs. In]]
 # Cryptography
 ***
-[[network-security-private-3rd.pdf#page=180&selection=100,0,100,45|Using the same sort of keys as Diffie-Hellman]]
+[[network-security-private-3rd.pdf#page=182&selection=91,0,91,74|As with ElGamal, the DSA algorithm requires choosing long-lived parameters]]
 
 
 ## 4-6-Homework

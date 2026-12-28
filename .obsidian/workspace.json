@@ -6,7 +6,7 @@
       {
         "id": "1190ad3da5054f47",
         "type": "tabs",
-        "dimension": 72.45098039215686,
+        "dimension": 65.4639175257732,
         "children": [
           {
             "id": "49ba2707c8e31b1c",
@@ -22,22 +22,6 @@
               },
               "icon": "lucide-file-text",
               "title": "A-First-Course-in-Probability"
-            }
-          },
-          {
-            "id": "d9ef6352e7c0df26",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "computer-networking-top-down-approach-9th.pdf",
-                "page": 658,
-                "left": 18,
-                "top": 237,
-                "zoom": 1.1
-              },
-              "icon": "lucide-file-text",
-              "title": "computer-networking-top-down-approach-9th"
             }
           },
           {
@@ -109,10 +93,10 @@
               "type": "pdf",
               "state": {
                 "file": "serious-cryptography-practical-2nd.pdf",
-                "page": 215,
-                "left": -8,
-                "top": 4,
-                "zoom": 1.9226190476190474
+                "page": 217,
+                "left": -9,
+                "top": 126,
+                "zoom": 1.7559523809523807
               },
               "icon": "lucide-file-text",
               "title": "serious-cryptography-practical-2nd"
@@ -126,8 +110,8 @@
               "state": {
                 "file": "network-security-private-3rd.pdf",
                 "page": 182,
-                "left": 90,
-                "top": 537,
+                "left": 83,
+                "top": 409,
                 "zoom": 1.1
               },
               "icon": "lucide-file-text",
@@ -141,10 +125,10 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 338,
-                "left": -18,
-                "top": 77,
-                "zoom": 0.857943925233645
+                "page": 350,
+                "left": -16,
+                "top": 128,
+                "zoom": 0.8341121495327103
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -157,9 +141,9 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 223,
-                "left": 49,
-                "top": 42,
+                "page": 224,
+                "left": 58,
+                "top": 542,
                 "zoom": 1
               },
               "icon": "lucide-file-text",
@@ -205,10 +189,10 @@
               "type": "pdf",
               "state": {
                 "file": "probability/bayes/Hoff.pdf",
-                "page": 16,
-                "left": -13,
-                "top": 620,
-                "zoom": 1.19318569770353
+                "page": 23,
+                "left": -15,
+                "top": 380,
+                "zoom": 1.015658784168241
               },
               "icon": "lucide-file-text",
               "title": "Hoff"
@@ -229,12 +213,12 @@
             }
           }
         ],
-        "currentTab": 12
+        "currentTab": 11
       },
       {
         "id": "6cd60c4c660c125a",
         "type": "tabs",
-        "dimension": 27.54901960784314,
+        "dimension": 34.5360824742268,
         "children": [
           {
             "id": "6672c9cca4388c32",
@@ -507,19 +491,19 @@
   "lastOpenFiles": [
     "probability/bayes/Hoff.pdf",
     "bookmarks/probability/hoff.md",
+    "bookmarks/english_grammar.md",
+    "math-concepts-every-scientist-should.pdf",
+    "network-security-private-3rd.pdf",
+    "fundamentals-of-english-grammar.pdf",
+    "bookmarks/network.md",
+    "serious-cryptography-practical-2nd.pdf",
     "bookmarks/progress.md",
     "probability/bayes/Bayesian-Workflow.pdf",
     "probability/bayes/West M., Harrison J. Bayesian forecasting and dynamic models (Springer, 1997)(ISBN 0387947256)(695s)_GL_.pdf",
     "probability/bayes/Lambert.pdf",
     "probability/bayes/kruschke_bayesian_in_R.pdf",
     "bookmarks/probability/bda3.md",
-    "bookmarks/network.md",
-    "math-concepts-every-scientist-should.pdf",
-    "network-security-private-3rd.pdf",
-    "bookmarks/english_grammar.md",
-    "fundamentals-of-english-grammar.pdf",
     "probability/bayes/BDA3.pdf",
-    "probability/bayes/RM-StatRethink-Bayes.pdf",
     "bookmarks/math_concepts_for_ds.md",
     "bookmarks/probability/intro_to_probability_by_joseph_blitzstein.md",
     "bookmarks/probability/linear_algebra_math.md",

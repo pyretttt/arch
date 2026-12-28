@@ -1,6 +1,5 @@
-
-[[fundamentals-of-english-grammar.pdf#page=339&selection=2,0,2,28|GUIDELINES FOR ARTICLE USAGE]]
+[[fundamentals-of-english-grammar.pdf#page=351&selection=3,0,18,1|USING THE OR 0 WITH NAMES , ..-...-.-]]
 
 
 **Answers**:
-![[fundamentals-of-english-grammar.pdf#page=503&rect=266,25,532,668]]
+![[fundamentals-of-english-grammar.pdf#page=504&rect=284,37,527,676]]

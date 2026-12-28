@@ -1,7 +1,8 @@
 [[computer-networking-top-down-approach-9th.pdf#page=659&selection=4,1,6,2|note on URLs. In]]
 # Cryptography
 ***
-[[network-security-private-3rd.pdf#page=182&selection=91,0,91,74|As with ElGamal, the DSA algorithm requires choosing long-lived parameters]]
+[[network-security-private-3rd.pdf#page=183&selection=83,0,83,55|What does it mean to be secure? It means several things]]
+
 
 
 ## 4-6-Homework

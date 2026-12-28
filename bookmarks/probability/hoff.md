@@ -1,2 +1,2 @@
-[[Hoff.pdf#page=16&selection=175,0,175,39|General estimation of a population mean]]
+[[Hoff.pdf#page=23&selection=335,4,335,38|Events, partitions and Bayes’ rule]]
 

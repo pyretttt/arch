@@ -109,10 +109,10 @@
               "type": "pdf",
               "state": {
                 "file": "network-security-private-3rd.pdf",
-                "page": 182,
-                "left": 83,
-                "top": 409,
-                "zoom": 1.1
+                "page": 188,
+                "left": 107,
+                "top": 85,
+                "zoom": 1.2
               },
               "icon": "lucide-file-text",
               "title": "network-security-private-3rd"
@@ -125,10 +125,10 @@
               "type": "pdf",
               "state": {
                 "file": "fundamentals-of-english-grammar.pdf",
-                "page": 350,
+                "page": 362,
                 "left": -16,
-                "top": 128,
-                "zoom": 0.8341121495327103
+                "top": 655,
+                "zoom": 0.8706099815157117
               },
               "icon": "lucide-file-text",
               "title": "fundamentals-of-english-grammar"
@@ -141,9 +141,9 @@
               "type": "pdf",
               "state": {
                 "file": "math-concepts-every-scientist-should.pdf",
-                "page": 224,
-                "left": 58,
-                "top": 542,
+                "page": 226,
+                "left": 6,
+                "top": 626,
                 "zoom": 1
               },
               "icon": "lucide-file-text",
@@ -189,10 +189,10 @@
               "type": "pdf",
               "state": {
                 "file": "probability/bayes/Hoff.pdf",
-                "page": 23,
-                "left": -15,
-                "top": 380,
-                "zoom": 1.015658784168241
+                "page": 44,
+                "left": -14,
+                "top": 647,
+                "zoom": 1.1266131051277966
               },
               "icon": "lucide-file-text",
               "title": "Hoff"
@@ -333,7 +333,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -487,15 +487,16 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "11429cd03789e58e",
+  "active": "b22365260c6de31f",
   "lastOpenFiles": [
     "probability/bayes/Hoff.pdf",
-    "bookmarks/probability/hoff.md",
-    "bookmarks/english_grammar.md",
+    "bookmarks/math_concepts_for_ds.md",
     "math-concepts-every-scientist-should.pdf",
-    "network-security-private-3rd.pdf",
-    "fundamentals-of-english-grammar.pdf",
     "bookmarks/network.md",
+    "network-security-private-3rd.pdf",
+    "bookmarks/english_grammar.md",
+    "fundamentals-of-english-grammar.pdf",
+    "bookmarks/probability/hoff.md",
     "serious-cryptography-practical-2nd.pdf",
     "bookmarks/progress.md",
     "probability/bayes/Bayesian-Workflow.pdf",
@@ -504,7 +505,6 @@
     "probability/bayes/kruschke_bayesian_in_R.pdf",
     "bookmarks/probability/bda3.md",
     "probability/bayes/BDA3.pdf",
-    "bookmarks/math_concepts_for_ds.md",
     "bookmarks/probability/intro_to_probability_by_joseph_blitzstein.md",
     "bookmarks/probability/linear_algebra_math.md",
     "bookmarks/db/postgresql_up_and_running.md",

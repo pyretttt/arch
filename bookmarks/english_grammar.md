@@ -1,5 +1,5 @@
-[[fundamentals-of-english-grammar.pdf#page=351&selection=3,0,18,1|USING THE OR 0 WITH NAMES , ..-...-.-]]
+[[fundamentals-of-english-grammar.pdf#page=362&selection=17,0,23,4|Adjective clauses wlth WHO and THAT]]
 
 
 **Answers**:
-![[fundamentals-of-english-grammar.pdf#page=504&rect=284,37,527,676]]
+![[fundamentals-of-english-grammar.pdf#page=506&rect=28,278,288,685]]

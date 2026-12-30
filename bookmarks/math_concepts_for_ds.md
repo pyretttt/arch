@@ -4,4 +4,6 @@ $$\begin{align}
 f_{Y(y)} = {\color{blue}\frac{\Delta g^{-1}(y)}{\Delta y}}  {\color{gray} f_X({\color{purple} g^{-1}(y)})}
 \end{align}$$
 where $y(x) = p$ which can be shown to have function $y(x) = \frac{1}{1 + \exp(-x)}$. I.e. sigmoid with derivative $\frac{dy}{dx} = y(1 - y) = pq$ 
-[[math-concepts-every-scientist-should.pdf#page=224&selection=6,0,6,29|Here is a series of exercises]]
+
+[[Hoff.pdf#page=44&selection=4,6,4,44|Inference for exchangeable binary data]]
+
